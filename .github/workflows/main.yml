@@ -1,0 +1,13 @@
+name: CyberLearn
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  myfirstjob:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: firstone
+        run: echo "Hello from first workflow"
